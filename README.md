@@ -7,7 +7,7 @@
 <body>
   
 <main>
-<header><h1>Groupe Schreiber</h1></header>
+<header><h1>Groupe Schreiber ☩ Pax • Ordo • Caritas</h1></header>
 <img src="Armes de la famille Schreiber de Sion ElevenLabs_image_ideogram-4-5_Pas de fond. No_2026-12-15T03_06_34" alt="Les armes de la famille Schreiber de Sion : D'azur, à deux triangles évidés et entrelacés d'or, accompagnés d'un poisson d'argent en chef et de trois copeaux de sinople en pointe.">
 Armes de la familles Schreiber de Sion.
 
