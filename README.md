@@ -2,7 +2,7 @@
 <html lang="fr" >
 <head>
 <meta charset ="UTF-8">
-<title>Groupe Schreiber</title>  
+<title>Groupe Schreiber ☩ Pax • Ordo • Caritas</title>  
 </head>
 <body>
   
