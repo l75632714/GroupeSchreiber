@@ -25,12 +25,11 @@
 </ul>
 </div>
 
-<a href= Le site officiel de Louise Émilie Schreiber :<br></a>
+<a href= Le site officiel de Louise Émilie Schreiber :</a><br>
 <a href= Plus de Louise Émilie Schreiber<br></a>
 <a href= Les Éditions L'Écrit Vain :<br></a>
 
-<img src="Armes de la famille Schreiber de Sion ElevenLabs_image_ideogram-4-5_Pas de fond. No_2026-12-15T03_06_34.png" alt="Les armes de la famille Schreiber de Sion : D'azur, à deux triangles évidés et entrelacés d'or, accompagnés d'un poisson d'argent en chef et de trois copeaux de sinople en pointe." width="10%">
-<h6 style="text-align: center;"> Armes de la famille Schreiber de Sion.</h6>
+<img src="Armes de la famille Schreiber de Sion ElevenLabs_image_ideogram-4-5_Pas de fond. No_2026-12-15T03_06_34.png" alt="Les armes de la famille Schreiber de Sion : D'azur, à deux triangles évidés et entrelacés d'or, accompagnés d'un poisson d'argent en chef et de trois copeaux de sinople en pointe." width="10%"> <h6 style="text-align: center;"> Armes de la famille Schreiber de Sion.</h6>
 
 <h2>The Schreiber's archives/ Les archives Schreiber<br></h2>
 </section>
